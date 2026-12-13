@@ -32,6 +32,17 @@ python train_tuned_lens.py --model sarvamai/sarvam-1 --tamil ../experiment_a_tok
 python latent_language.py --models sarvamai/sarvam-1 --tuned_lens tuned_lens --out results_tuned_lens
 ```
 
+**Causal test.** `causal_ablation.py` removes, at every layer 30-90% deep, the directions that the lens
+reads as the English word, and checks whether the model still produces the Tamil answer. Controls:
+removing an unrelated English word's directions (same number of directions) and the Tamil answer's own
+first token (positive control). Prompts and seed are identical to `latent_language.py`, so accuracy
+without intervention reproduces Experiment B.
+
+```bash
+python causal_ablation.py --models sarvamai/sarvam-1 google/gemma-3-1b-pt meta-llama/Llama-3.2-3B
+python causal_ablation.py --models google/gemma-3-4b-pt --offload
+```
+
 ## Results
 
 - `results_logit_lens/`: the 12 models of Table 7 plus Gemma-4-E2B. Per model:

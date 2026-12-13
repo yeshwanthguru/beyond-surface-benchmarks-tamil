@@ -22,7 +22,8 @@ and need up to 7.6 times as many tokens as English for the same content (FLORES-
 Tamil-only SentencePiece vocabulary needs 1.63. Rankings are stable across encyclopedic, literary,
 classical and news text. On parallel text in twelve languages, an Indic script raises token cost about
 1.7-fold and agglutinative morphology about 1.25-fold (tokenizer held fixed); Tamil is the cheapest of
-the four Dravidian languages for 12 of 18 tokenizers.
+the four Dravidian languages for 12 of 18 tokenizers. Writing the same Tamil sentences in Latin script
+removes about half of the cost for widely used tokenizers.
 
 **Latent language.** In a Tamil-only description task, 7 of 12 models assign substantial probability to
 the English word in their upper-middle layers before producing the Tamil answer. This English stage is
@@ -51,6 +52,7 @@ cd experiment_a_tokenization
 python fertility_experiment.py --source wikiapi --contact you@example.com --out results
 python robustness_experiment.py --sets wiki wikisource kural flores --contact you@example.com
 python multilingual_experiment.py --flores_tgz results_robustness/sets/flores200_dataset.tar.gz
+python romanized_experiment.py --flores_tgz results_robustness/sets/flores200_dataset.tar.gz
 
 # Experiment B (logit lens; one model at a time is fine)
 cd ../experiment_b_latent_language

@@ -20,6 +20,9 @@ Measures how efficiently each tokenizer represents Tamil on 10,000 held-out Tami
 - `multilingual_experiment.py`: runs the same tokenizers on FLORES-200 in twelve languages (four
   Dravidian, two Indo-Aryan, three agglutinative Latin-script, Korean, two fusional controls) and
   reports token cost relative to English on the same sentences.
+- `romanized_experiment.py`: transliterates the FLORES-200 Tamil sentences into Latin script (ISO 15919
+  and a simplified ASCII romanization) and measures the same tokenizers on all three versions, so that
+  only the script changes.
 - `robustness_experiment.py`: re-evaluates the same tokenizers on four kinds of text (Wikipedia,
   Wikisource, the Tirukkural couplets, FLORES-200) with 95% bootstrap confidence intervals, and
   computes the parallel Tamil/English token ratio on FLORES-200.
@@ -30,6 +33,7 @@ python fertility_experiment.py --source wikiapi --contact you@example.com --out 
 python fertility_experiment.py --tamil_file results/test_tamil.txt --english_file results/wiki_en_api.txt --out results_rerun
 python robustness_experiment.py --sets wiki wikisource kural flores --contact you@example.com
 python multilingual_experiment.py --flores_tgz results_robustness/sets/flores200_dataset.tar.gz
+python romanized_experiment.py --flores_tgz results_robustness/sets/flores200_dataset.tar.gz
 ```
 
 The tokenizer list in `fertility_experiment.py` (`DEFAULT_TOKENIZERS`) includes every released
@@ -62,6 +66,7 @@ decoding.
   texts in `sets/`.
 - `results_multilingual/`, `results_multilingual_2026/`: the twelve-language FLORES-200 comparison for
   the first and the 2026 tokenizers (`analysis/multilingual_analysis.py` merges them).
+- `results_romanized/`: Tamil script vs. ISO 15919 vs. ASCII romanization of the same sentences.
 - `results_robustness_2026/`: the same analysis for tokenizers released in 2026 (Gemma 4, Sarvam-30B,
   Qwen 3.6). One Wikipedia sentence was dropped when the set was reloaded, so these Wikipedia values
   can differ by 0.01 from the first run.
