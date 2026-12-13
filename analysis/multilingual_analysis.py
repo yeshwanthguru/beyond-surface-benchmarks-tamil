@@ -87,5 +87,5 @@ ax.grid(axis="y", color="#e6e6e6", lw=0.6); ax.set_axisbelow(True)
 h = [Line2D([], [], marker="o", ls="", color=c, label=l, markersize=4.5) for l, c in cols.items()]
 h.append(Line2D([], [], color="#222", lw=1.4, label="Median over tokenizers"))
 ax.legend(handles=h, loc="upper left", frameon=False, fontsize=6.8, ncol=2)
-fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig_multilingual.pdf"))
+fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig_multilingual.pdf")); fig.savefig(os.path.join(OUT, "fig_multilingual.png"), dpi=200)
 print("saved", OUT)

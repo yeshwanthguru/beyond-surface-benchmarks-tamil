@@ -58,10 +58,32 @@ def norm_gain(norm, d):
     w = getattr(norm, "weight", None)
     if w is None:
         return torch.ones(d)
+    if w.device.type == "meta":
+        raise RuntimeError("final normalization weights were offloaded; rerun without --offload or with a larger --gpu_gb")
     w = w.detach().float().cpu()
     if "gemma" in type(norm).__name__.lower():  # Gemma RMSNorm scales by (1 + weight)
         w = 1.0 + w
     return w
+
+
+def offload_map(model_id, args, dtype):
+    """Device map for --offload: middle layers may go to CPU RAM, but the embeddings, the final
+    normalization and the output layer stay on the GPU, because their weights are read directly."""
+    from accelerate import infer_auto_device_map, init_empty_weights
+    from transformers import AutoConfig, AutoModelForCausalLM
+    cfg = AutoConfig.from_pretrained(model_id)
+    with init_empty_weights():
+        empty = AutoModelForCausalLM.from_config(cfg)
+    dm = infer_auto_device_map(empty, max_memory={0: f"{args.gpu_gb}GiB", "cpu": f"{args.cpu_gb}GiB"},
+                               no_split_module_classes=getattr(empty, "_no_split_modules", None), dtype=dtype)
+    for name in list(dm):
+        last = name.split(".")[-1]
+        if "lm_head" in name or "embed_tokens" in name or (last.endswith("norm") and ".layers." not in name):
+            dm[name] = 0
+    for name in ("lm_head",):
+        dm.setdefault(name, 0)
+    print(f"[offload] {sum(1 for v in dm.values() if v == 'cpu')} module groups in CPU RAM", flush=True)
+    return dm
 
 
 @torch.no_grad()
@@ -76,8 +98,7 @@ def run_model(model_id, words, args, info):
         kw["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_compute_dtype=torch.bfloat16)
         kw["device_map"] = "auto"
     elif args.offload and device == "cuda":
-        kw["device_map"] = "auto"
-        kw["max_memory"] = {0: f"{args.gpu_gb}GiB", "cpu": f"{args.cpu_gb}GiB"}
+        kw["device_map"] = offload_map(model_id, args, kw["dtype"])
     model = AutoModelForCausalLM.from_pretrained(model_id, **kw)
     if "device_map" not in kw:
         model.to(device)
