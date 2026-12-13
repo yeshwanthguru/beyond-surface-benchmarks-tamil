@@ -34,7 +34,7 @@ Tamil, a Dravidian language with more than 80 million speakers, is usually evalu
 | 🌏 | **The script is the bigger cause.** With the tokenizer held fixed, an Indic script multiplies cost by **1.68** (95% CI 1.30–2.16) and agglutinative morphology by **1.25** (1.16–1.35). Tamil is the best-served of four Dravidian languages for 12 of 18 tokenizers. | 12 languages, FLORES-200 |
 | 🔁 | **Same Tamil, Latin letters: about half the cost disappears.** Romanizing the same sentences cuts Llama 3 from 7.63× to 2.39× English. | Tamil vs. romanized Tamil |
 | 🧠 | **Models pass through English even when everything is Tamil.** In a Tamil-only task, 7 of 12 models show the English word in their middle layers; this tracks task ability (Spearman ρ = 0.88, 95% CI 0.57–0.98). | Logit lens, 12 models; tuned lens, 3 |
-| ⚡ | **And they need it.** Removing the English directions roughly halves Tamil-only accuracy (Sarvam-1: 0.55 → 0.29), while removing an unrelated word's directions does not (0.56). Copying a Tamil word is unaffected. | Causal ablation, 3 models |
+| ⚡ | **And they need it.** Removing the English directions cuts Tamil-only accuracy by about half or more (Gemma-3-4B: 0.57 → 0.21; Sarvam-1: 0.55 → 0.29), while removing an unrelated word's directions does not (0.55, 0.56). Copying a Tamil word is unaffected. | Causal ablation, 4 models |
 
 ## Results at a glance
 
@@ -73,7 +73,7 @@ Every model and tokenizer used, with its source, licence and results. *Tamil cos
 | Llama 4 Scout | [`meta-llama/Llama-4-Scout-17B-16E`](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) | Llama 4 Community | 6.09 | 3.74× | · | – | – | · | · |
 | Muse Glimmer 30B | [`meta-models/Muse-Glimmer-30B`](https://huggingface.co/meta-models/Muse-Glimmer-30B) | Apache 2.0 | 6.09 | 3.74× | · | – | – | · | · |
 | Gemma 3 1B | [`google/gemma-3-1b-pt`](https://huggingface.co/google/gemma-3-1b-pt) | Gemma Terms of Use | 2.57 | 1.47× | ✅ | 0.13 | 0.16 | ✅ | ✅ |
-| Gemma 3 4B | [`google/gemma-3-4b-pt`](https://huggingface.co/google/gemma-3-4b-pt) | Gemma Terms of Use | 2.57 | 1.47× | ✅ | 0.57 | 0.72 | · | · |
+| Gemma 3 4B | [`google/gemma-3-4b-pt`](https://huggingface.co/google/gemma-3-4b-pt) | Gemma Terms of Use | 2.57 | 1.47× | ✅ | 0.57 | 0.72 | · | ✅ |
 | Gemma 4 E2B | [`google/gemma-4-E2B`](https://huggingface.co/google/gemma-4-E2B) | Apache 2.0 | 2.57 | 1.47× | ✅¹ | 0.38 | n/a¹ | · | · |
 | Qwen 2.5 1.5B | [`Qwen/Qwen2.5-1.5B`](https://huggingface.co/Qwen/Qwen2.5-1.5B) | Apache 2.0 | 9.99 | 6.11× | ✅ | 0.00 | 0.00 | · | · |
 | Qwen 2.5 3B | [`Qwen/Qwen2.5-3B`](https://huggingface.co/Qwen/Qwen2.5-3B) | Qwen Research | 9.99 | 6.11× | · | – | – | · | · |

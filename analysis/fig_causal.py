@@ -9,12 +9,12 @@ from matplotlib.patches import Patch
 
 H = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(H, "out"); os.makedirs(OUT, exist_ok=True)
 s = pd.read_csv(os.path.join(H, "..", "experiment_b_latent_language", "results_causal", "causal_summary.csv"))
-models = [("sarvamai/sarvam-1", "Sarvam-1"), ("meta-llama/Llama-3.2-3B", "Llama-3.2-3B"), ("google/gemma-3-1b-pt", "Gemma-3-1B")]
+models = [("google/gemma-3-4b-pt", "Gemma-3-4B"), ("sarvamai/sarvam-1", "Sarvam-1"), ("meta-llama/Llama-3.2-3B", "Llama-3.2-3B"), ("google/gemma-3-1b-pt", "Gemma-3-1B")]
 conds = [("acc_none", "Nothing removed", "#8a8f98"), ("acc_english", "English directions removed", "#f47230"),
          ("acc_unrelated", "Unrelated-word directions removed", "#257de0"), ("acc_tamil", "Tamil-token direction removed", "#c9c2e8")]
 plt.rcParams.update({"font.size": 8, "pdf.fonttype": 42})
-fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.9), sharey=True)
-w = 0.19
+fig, axes = plt.subplots(1, 2, figsize=(8.4, 2.9), sharey=True)
+w = 0.2
 for ax, (task, title) in zip(axes, [("cloze", "Description task (Tamil only)"), ("translation", "Translation task")]):
     for j, (mid, label) in enumerate(models):
         r = s[(s.model == mid) & (s.task == task)].iloc[0]
