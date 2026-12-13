@@ -4,6 +4,7 @@ title: "Beyond Surface Benchmarks: code and data"
 authors:
   - given-names: Yeshwanth
     family-names: Guru
+    orcid: "https://orcid.org/0009-0007-6353-4033"
     affiliation: "Department of Mechanical Engineering, Amrita School of Engineering, Chennai, Amrita Vishwa Vidyapeetham"
 license: MIT
 date-released: 2026-12-13
@@ -13,5 +14,6 @@ preferred-citation:
   authors:
     - given-names: Yeshwanth
       family-names: Guru
+      orcid: "https://orcid.org/0009-0007-6353-4033"
   year: 2027
   status: submitted
