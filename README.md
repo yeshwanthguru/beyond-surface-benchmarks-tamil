@@ -38,27 +38,20 @@ Tamil, a Dravidian language with more than 80 million speakers, is usually evalu
 
 ## Results at a glance
 
-<table>
-<tr>
-<td width="50%"><img src="assets/fig_fertility.png" alt="Tamil fertility per tokenizer"></td>
-<td width="50%"><img src="assets/fig_multilingual.png" alt="Token cost relative to English in twelve languages"></td>
-</tr>
-<tr>
-<td><b>Tokens per Tamil word</b> for 24 distinct tokenizers. Tamil-only and Indic-adapted vocabularies need 1.6–2.6; widely used ones up to 12.25.</td>
-<td><b>Same sentences, twelve languages.</b> Each point is a tokenizer. Dravidian languages are the most expensive; Latin-script agglutinative languages are not.</td>
-</tr>
-<tr>
-<td><img src="assets/fig_romanized.png" alt="Tamil script vs romanized Tamil"></td>
-<td><img src="assets/fig_causal.png" alt="Causal ablation results"></td>
-</tr>
-<tr>
-<td><b>Same Tamil, two scripts.</b> Romanizing removes about half of the cost for tokenizers that cover Tamil script poorly, and adds cost for those that cover it well.</td>
-<td><b>Causal test.</b> Removing the English word's readout directions (orange) hurts Tamil accuracy; removing an unrelated word's (blue) does not.</td>
-</tr>
-</table>
+<p align="center"><img src="assets/fig_fertility.png" width="80%" alt="Tamil fertility per tokenizer"></p>
+<p align="center"><sub><b>Tokens per Tamil word</b> for 24 distinct tokenizers. Tamil-only and Indic-adapted vocabularies need 1.6–2.6; widely used ones up to 12.25.</sub></p>
 
-<p align="center"><img src="assets/fig_latent.png" width="85%" alt="English stage vs task ability"></p>
+<p align="center"><img src="assets/fig_multilingual.png" width="90%" alt="Token cost relative to English in twelve languages"></p>
+<p align="center"><sub><b>Same sentences, twelve languages.</b> Each point is a tokenizer; bars mark the median. Dravidian languages are the most expensive; Latin-script agglutinative languages are not.</sub></p>
+
+<p align="center"><img src="assets/fig_romanized.png" width="80%" alt="Tamil script vs romanized Tamil"></p>
+<p align="center"><sub><b>Same Tamil, two scripts.</b> Romanizing removes about half of the cost for tokenizers that cover Tamil script poorly, and adds cost for those that cover it well.</sub></p>
+
+<p align="center"><img src="assets/fig_latent.png" width="95%" alt="English stage vs task ability"></p>
 <p align="center"><sub><b>The English stage tracks ability.</b> (a) Relative English score vs. accuracy in the Tamil-only description task, 12 models. (b) Continued Tamil pre-training (Llama-2 → Tamil-LLaMA) added the English stage. (c) It grows with scale (Gemma-3 1B → 4B).</sub></p>
+
+<p align="center"><img src="assets/fig_causal.png" width="95%" alt="Causal ablation results"></p>
+<p align="center"><sub><b>Causal test.</b> Removing the English word's readout directions (orange) hurts Tamil accuracy; removing an unrelated word's directions (blue) does not. The Tamil-token removal is a positive control.</sub></p>
 
 ### What the token tax means in practice
 
