@@ -1,0 +1,15 @@
+{
+  "model": "sarvamai/sarvam-1",
+  "steps": 600,
+  "batch": 4,
+  "seq_len": 128,
+  "positions": 96,
+  "lr": 0.001,
+  "tamil": "train_tamil.txt",
+  "english": "wiki_en_api.txt",
+  "train_chunks": 3188,
+  "heldout_chunks": 80,
+  "seconds": 282,
+  "date": "2026-12-13",
+  "torch": "2.11.0+cu128"
+}

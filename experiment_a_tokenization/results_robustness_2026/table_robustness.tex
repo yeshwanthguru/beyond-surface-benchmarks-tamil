@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Tamil fertility (tokens per word) with 95\% bootstrap confidence intervals on different kinds of Tamil text: flores: FLORES-200 dev+devtest (parallel Tamil-English) (2,009 sentences); wiki: user file wiki_eval.txt (9,999 sentences); wikisource: user file wikisource_eval.txt (10,000 sentences); kural: user file kural_eval.txt (1,330 sentences).}
+\label{tab:robustness}
+\begin{tabular}{lrrrr}
+\toprule
+Tokenizer & flores & wiki & wikisource & kural \\
+\midrule
+Gemma-4 & 2.37 [2.35, 2.39] & 2.56 [2.55, 2.57] & 2.70 [2.69, 2.71] & 3.03 [3.01, 3.05] \\
+Sarvam-30B & 2.37 [2.35, 2.39] & 2.56 [2.55, 2.57] & 2.70 [2.69, 2.71] & 3.03 [3.01, 3.05] \\
+Qwen3.6 & 4.23 [4.21, 4.25] & 4.43 [4.42, 4.44] & 4.32 [4.30, 4.34] & 4.42 [4.40, 4.45] \\
+\bottomrule
+\end{tabular}
+\end{table}

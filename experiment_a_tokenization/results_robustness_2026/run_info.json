@@ -1,0 +1,29 @@
+{
+  "sets": {
+    "flores": {
+      "sentences": 2009,
+      "description": "FLORES-200 dev+devtest (parallel Tamil-English)",
+      "words": 32820
+    },
+    "wiki": {
+      "sentences": 9999,
+      "description": "user file wiki_eval.txt",
+      "words": 115848
+    },
+    "wikisource": {
+      "sentences": 10000,
+      "description": "user file wikisource_eval.txt",
+      "words": 81845
+    },
+    "kural": {
+      "sentences": 1330,
+      "description": "user file kural_eval.txt",
+      "words": 9332
+    }
+  },
+  "date": "2026-12-13",
+  "seed": 13,
+  "bootstrap": 1000,
+  "failures": [],
+  "runtime_s": 31
+}

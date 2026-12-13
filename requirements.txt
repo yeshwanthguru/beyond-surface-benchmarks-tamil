@@ -1,0 +1,20 @@
+# Experiment A (tokenizer audit; CPU only)
+transformers>=4.44
+tokenizers
+sentencepiece
+tiktoken
+datasets
+regex
+morfessor
+pandas
+tabulate
+matplotlib
+protobuf
+gguf>=0.10
+requests
+# Experiment B (logit lens / tuned lens; NVIDIA GPU recommended)
+torch>=2.3
+accelerate
+scipy
+numpy
+# optional, for 4-bit loading of 7-8B models: bitsandbytes

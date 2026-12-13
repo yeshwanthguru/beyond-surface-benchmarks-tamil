@@ -1,0 +1,14 @@
+{
+  "n_test_sentences": 10000,
+  "n_test_tamil_words": 110714,
+  "n_train_sentences": 37077,
+  "n_english_sentences": 4873,
+  "tamil_source": "ta.wikipedia.org API, random article intros, fetched 2026-12-13",
+  "english_source": "en.wikipedia.org API, random article intros",
+  "seed": 13,
+  "failures": [],
+  "runtime_s": 20,
+  "python": "3.13.14",
+  "transformers": "5.27.1",
+  "sentencepiece": "0.2.3"
+}

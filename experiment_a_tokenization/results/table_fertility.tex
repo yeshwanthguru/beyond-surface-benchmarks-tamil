@@ -1,0 +1,45 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Tokenizer efficiency on 10,000 held-out Tamil sentences (110,714 Tamil words). Fertility = tokens per word (lower is better); CPT = characters per token; WFR = share of words split into more than one token; Akshara split = share of words with a token boundary inside a grapheme cluster; Ta/En = Tamil fertility divided by English fertility for the same tokenizer.}
+\label{tab:fertility_measured}
+\begin{tabular}{lrrrrr}
+\toprule
+Tokenizer & Fertility & CPT & WFR (\%) & Akshara split (\%) & Ta/En \\
+\midrule
+Grok-2 & 1.21 & 6.78 & 1.1 & 0.0 & 1.02 \\
+Morfessor (morphological) & 1.61 & 5.11 & 48.1 & 6.7 & -- \\
+Tamil-only SPM-BPE 32k & 1.63 & 5.03 & 29.7 & 12.4 & -- \\
+Tamil-only SPM-UNIGRAM 32k & 1.72 & 4.77 & 36.0 & 4.6 & -- \\
+MuRIL (Indian languages) & 1.76 & 4.68 & 32.0 & 6.8 & 1.29 \\
+Tamil-only SPM-BPE 16k & 1.79 & 4.60 & 37.7 & 16.7 & -- \\
+Tamil-only SPM-UNIGRAM 16k & 1.84 & 4.47 & 40.1 & 4.7 & -- \\
+BLOOM (Tamil in training data) & 2.16 & 3.80 & 56.7 & 39.8 & 1.60 \\
+Tamil-LLaMA-7B (vocab-extended) & 2.36 & 3.49 & 54.2 & 8.2 & 1.57 \\
+Sarvam-1 (Indic) & 2.53 & 3.25 & 63.7 & 25.5 & 1.47 \\
+Gemma-4 & 2.57 & 3.20 & 65.0 & 25.0 & 1.80 \\
+Gemma-3-1B & 2.57 & 3.20 & 65.0 & 25.0 & 1.80 \\
+Sarvam-30B & 2.58 & 3.19 & 65.0 & 25.0 & 1.81 \\
+XLM-R-base (250k SPM) & 2.58 & 3.18 & 68.9 & 20.6 & 1.74 \\
+mT5-base (250k SPM) & 2.65 & 3.11 & 87.8 & 39.8 & 1.69 \\
+Gemini gemini-3.1-flash-lite (API count) & 2.66 & 3.09 & nan & -- & 1.79 \\
+Gemini gemini-3.8-flash (API count) & 2.66 & 3.09 & nan & -- & 1.79 \\
+GPT-4o (o200k\_base) & 3.30 & 2.49 & 84.3 & 66.0 & 2.40 \\
+OpenAI gpt-oss-20b & 3.30 & 2.49 & 84.3 & 66.0 & 2.40 \\
+Mistral-Nemo (Tekken) & 3.76 & 2.19 & 89.3 & 74.7 & 2.56 \\
+Qwen3.6 & 4.44 & 1.85 & 95.1 & 67.3 & 3.04 \\
+DeepSeek-V3 & 4.97 & 1.66 & 99.4 & 87.5 & 3.59 \\
+DeepSeek-V4 & 4.97 & 1.66 & 99.4 & 87.5 & 3.59 \\
+Muse-Glimmer-30B & 6.09 & 1.35 & 99.8 & 95.0 & 4.41 \\
+Llama-4-Scout & 6.09 & 1.35 & 99.8 & 95.0 & 4.41 \\
+Qwen3-4B & 9.99 & 0.82 & 100.0 & 100.0 & 6.80 \\
+Qwen2.5-3B & 9.99 & 0.82 & 100.0 & 100.0 & 6.80 \\
+Aya-Expanse-8B & 10.18 & 0.81 & 100.0 & 100.0 & 7.24 \\
+Mistral-7B-v0.3 & 10.40 & 0.79 & 100.0 & 99.5 & 6.51 \\
+Llama-2-7B & 10.81 & 0.76 & 100.0 & 99.6 & 6.65 \\
+Llama-3.2-3B (also Llama-3.1) & 12.25 & 0.67 & 100.0 & 100.0 & 8.78 \\
+GPT-4 (cl100k\_base) & 12.25 & 0.67 & 100.0 & 100.0 & 8.77 \\
+Phi-4 & 12.25 & 0.67 & 100.0 & 100.0 & 8.77 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+# large or regenerable files
+experiment_b_latent_language/tuned_lens/*/translators.pt
+experiment_a_tokenization/results/wiki_ta_api*.txt
+experiment_a_tokenization/results_robustness*/sets/flores200*
+experiment_a_tokenization/results_robustness*/sets/*_raw.txt
+experiment_a_tokenization/results_robustness*/sets/kural_source.json
+analysis/out/

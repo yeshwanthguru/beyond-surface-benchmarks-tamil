@@ -1,0 +1,29 @@
+{
+  "sets": {
+    "wiki": {
+      "sentences": 10000,
+      "description": "Tamil Wikipedia (Experiment A test set)",
+      "words": 115855
+    },
+    "wikisource": {
+      "sentences": 10000,
+      "description": "Tamil Wikisource, 2005 random pages (main + Page namespaces)",
+      "words": 81845
+    },
+    "kural": {
+      "sentences": 1330,
+      "description": "Tirukkural, 1,330 original couplets (Line1+Line2)",
+      "words": 9332
+    },
+    "flores": {
+      "sentences": 2009,
+      "description": "FLORES-200 dev+devtest (parallel Tamil-English)",
+      "words": 32820
+    }
+  },
+  "date": "2026-12-13",
+  "seed": 13,
+  "bootstrap": 1000,
+  "failures": [],
+  "runtime_s": 1102
+}

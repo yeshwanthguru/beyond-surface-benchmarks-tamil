@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Beyond Surface Benchmarks: code and data"
+authors:
+  - given-names: Yeshwanth
+    family-names: Guru
+    affiliation: "Department of Mechanical Engineering, Amrita School of Engineering, Chennai, Amrita Vishwa Vidyapeetham"
+license: MIT
+date-released: 2026-12-13
+preferred-citation:
+  type: article
+  title: "Beyond Surface Benchmarks: A Structural-Mechanistic Position on Foundation Models for Tamil, with Evidence from Tokenization and Latent Language"
+  authors:
+    - given-names: Yeshwanth
+      family-names: Guru
+  year: 2027
+  status: submitted

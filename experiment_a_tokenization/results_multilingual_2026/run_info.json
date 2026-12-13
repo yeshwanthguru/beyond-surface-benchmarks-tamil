@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13 18:55",
+  "sentences": 2009,
+  "english_words": 42820,
+  "languages": [
+    "tam_Taml",
+    "mal_Mlym",
+    "tel_Telu",
+    "kan_Knda",
+    "hin_Deva",
+    "ben_Beng",
+    "tur_Latn",
+    "fin_Latn",
+    "hun_Latn",
+    "kor_Hang",
+    "deu_Latn",
+    "spa_Latn"
+  ],
+  "tokenizers": [
+    "DeepSeek-V4",
+    "Gemma-4",
+    "Muse-Glimmer-30B",
+    "Qwen3.6",
+    "Sarvam-30B"
+  ],
+  "identical_reported_once": [],
+  "seed": 13,
+  "bootstrap": 1000,
+  "versions": {
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "tiktoken": "0.14.0",
+    "pandas": "3.0.6",
+    "numpy": "2.5.1"
+  },
+  "failures": [],
+  "runtime_s": 74
+}

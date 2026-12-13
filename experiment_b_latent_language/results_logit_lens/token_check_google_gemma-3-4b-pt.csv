@@ -1,0 +1,552 @@
+task,en,ta,target_tokens,target_pieces,en_first_tokens,en_strict_tokens,boundary_clean,final_word_correct
+translation,water,தண்ணீர்,3,த | ண்ண | ீர், water | water, water | water,True,False
+translation,tree,மரம்,2,ம | ரம், tree | tree, tree | tree,True,False
+translation,house,வீடு,2,வீ | டு, house | house, house | house,True,True
+translation,dog,நாய்,2,ந | ாய், dog | dog, dog | dog,True,True
+translation,cat,பூனை,2,பூ | னை, cat | cat, cat | cat,True,True
+translation,sun,சூரியன்,3,சூ | ரிய | ன், sun | sun, sun | sun,True,True
+translation,moon,நிலா,2,நில | ா, moon | moon, moon | moon,True,False
+translation,star,நட்சத்திரம்,3,ந | ட்சத்திர | ம், star | star, star | star,True,True
+translation,river,ஆறு,2,ஆ | று,river |  river,river |  river,True,False
+translation,mountain,மலை,1,மலை, mountain | mountain, mountain | mountain,True,True
+translation,sea,கடல்,2,கட | ல், sea | sea, sea | sea,True,True
+translation,rain,மழை,2,ம | ழை,rain |  rain,rain |  rain,True,True
+translation,fire,நெருப்பு,3,நெ | ரு | ப்பு, fire | fire, fire | fire,True,True
+translation,flower,பூ,1,பூ, flower | flower, flower | flower,True,True
+translation,fruit,பழம்,3,ப | ழ | ம், fruit | fruit, fruit | fruit,True,True
+translation,milk,பால்,1,பால், milk | milk, milk | milk,True,True
+translation,rice,அரிசி,3,அ | ரி | சி, rice | rice, rice | rice,True,False
+translation,salt,உப்பு,2,உ | ப்பு, salt | salt, salt | salt,True,True
+translation,eye,கண்,2,க | ண், eye | eye, eye | eye,True,True
+translation,ear,காது,2,கா | து,ear |  ear,ear |  ear,True,False
+translation,nose,மூக்கு,2,மூ | க்கு, nose | nose, nose | nose,True,True
+translation,hand,கை,1,கை, hand | hand, hand | hand,True,True
+translation,leg,கால்,2,க | ால்,leg |  leg,leg |  leg,True,False
+translation,head,தலை,1,தலை, head | head, head | head,True,True
+translation,mouth,வாய்,1,வாய், mouth | mouth, mouth | mouth,True,True
+translation,tooth,பல்,2,ப | ல், tooth | tooth, tooth | tooth,True,False
+translation,hair,முடி,1,முடி, hair | hair, hair | hair,True,True
+translation,heart,இதயம்,2,இத | யம், heart | heart, heart | heart,True,True
+translation,blood,இரத்தம்,2,இர | த்தம், blood | blood, blood | blood,True,True
+translation,bird,பறவை,3,ப | ற | வை, bird | bird, bird | bird,True,True
+translation,fish,மீன்,2,மீ | ன், fish | fish, fish | fish,True,True
+translation,cow,பசு,1,பசு, cow | cow, cow | cow,True,True
+translation,horse,குதிரை,3,கு | திர | ை, horse | horse, horse | horse,True,True
+translation,elephant,யானை,3,ய | ான | ை, elephant | elephant, elephant | elephant,True,False
+translation,tiger,புலி,2,பு | லி, tiger | tiger, tiger | tiger,True,False
+translation,lion,சிங்கம்,2,சி | ங்கம், lion | lion, lion | lion,True,False
+translation,snake,பாம்பு,2,பா | ம்பு, snake | snake, snake | snake,True,False
+translation,monkey,குரங்கு,3,கு | ர | ங்கு, monkey | monkey, monkey | monkey,True,False
+translation,book,புத்தகம்,3,பு | த்த | கம், book | book, book | book,True,True
+translation,school,பள்ளி,2,ப | ள்ளி, school | school, school | school,True,True
+translation,teacher,ஆசிரியர்,2,ஆ | சிரியர், teacher | teacher, teacher | teacher,True,True
+translation,student,மாணவர்,2,மாண | வர், student | student, student | student,True,True
+translation,mother,தாய்,2,த | ாய், mother | mother, mother | mother,True,False
+translation,father,தந்தை,2,த | ந்தை, father | father, father | father,True,False
+translation,brother,சகோதரன்,4,ச | கோ | த | ரன், brother | brother, brother | brother,True,False
+translation,sister,சகோதரி,4,ச | கோ | த | ரி, sister | sister, sister | sister,True,True
+translation,child,குழந்தை,2,குழந்த | ை, child | child, child | child,True,True
+translation,king,அரசன்,3,அ | ர | சன்,king |  king,king |  king,True,False
+translation,queen,அரசி,3,அ | ர | சி, queen | queen, queen | queen,True,False
+translation,road,சாலை,1,சாலை, road | road, road | road,True,True
+translation,village,கிராமம்,3,கிர | ாம | ம், village | village, village | village,True,True
+translation,city,நகரம்,2,நக | ரம், city | city, city | city,True,True
+translation,country,நாடு,1,நாடு, country | country, country | country,True,True
+translation,door,கதவு,3,க | த | வு, door | door, door | door,True,True
+translation,window,ஜன்னல்,3,ஜ | ன்ன | ல், window | window, window | window,True,False
+translation,chair,நாற்காலி,3,நா | ற்க | ாலி, chair | chair, chair | chair,True,False
+translation,table,மேசை,2,மே | சை, table | table, table | table,True,True
+translation,bed,படுக்கை,3,ப | டுக்க | ை, bed | bed, bed | bed,True,False
+translation,knife,கத்தி,2,க | த்தி, knife | knife, knife | knife,True,True
+translation,money,பணம்,2,ப | ணம், money | money, money | money,True,True
+translation,gold,தங்கம்,2,த | ங்கம், gold | gold, gold | gold,True,False
+translation,iron,இரும்பு,2,இ | ரும்பு,iron |  iron,iron |  iron,True,True
+translation,stone,கல்,1,கல், stone | stone, stone | stone,True,True
+translation,sand,மணல்,2,மண | ல், sand | sand, sand | sand,True,True
+translation,wind,காற்று,1,காற்று, wind | wind, wind | wind,True,True
+translation,sky,வானம்,2,வான | ம், sky | sky, sky | sky,True,True
+translation,cloud,மேகம்,2,மே | கம், cloud | cloud, cloud | cloud,True,True
+translation,night,இரவு,2,இர | வு, night | night, night | night,True,True
+translation,morning,காலை,2,கா | லை, morning | morning, morning | morning,True,True
+translation,evening,மாலை,2,மா | லை, evening | evening, evening | evening,True,True
+translation,year,ஆண்டு,2,ஆ | ண்டு, year | year, year | year,True,True
+translation,time,நேரம்,2,நே | ரம், time | time, time | time,True,True
+translation,name,பெயர்,2,பெ | யர்,name |  name,name |  name,True,True
+translation,word,சொல்,2,சொ | ல்,word |  word,word |  word,True,True
+translation,song,பாடல்,2,பா | டல், song | song, song | song,True,True
+translation,dance,நடனம்,2,நட | னம், dance | dance, dance | dance,True,True
+translation,food,உணவு,3,உ | ண | வு, food | food, food | food,True,True
+translation,egg,முட்டை,2,மு | ட்டை, egg | egg, egg | egg,True,True
+translation,sugar,சர்க்கரை,3,ச | ர்க்க | ரை, sugar | sugar, sugar | sugar,True,True
+translation,oil,எண்ணெய்,3,எ | ண்ண | ெய், oil | oil, oil | oil,True,True
+translation,honey,தேன்,2,த | ேன், honey | honey, honey | honey,True,False
+translation,leaf,இலை,2,இ | லை, leaf | leaf, leaf | leaf,True,True
+translation,seed,விதை,2,வி | தை, seed | seed, seed | seed,True,True
+translation,root,வேர்,2,வே | ர், root | root, root | root,True,False
+translation,forest,காடு,2,கா | டு, forest | forest, forest | forest,True,False
+translation,island,தீவு,2,தீ | வு, island | island, island | island,True,True
+translation,ship,கப்பல்,3,க | ப்ப | ல்,ship |  ship,ship |  ship,True,True
+translation,boat,படகு,2,பட | கு, boat | boat, boat | boat,True,False
+translation,god,கடவுள்,3,கட | வு | ள், god | god, god | god,True,True
+translation,temple,கோயில்,2,கோ | யில்,tem |  temple, temple,True,True
+translation,war,போர்,2,போ | ர், war | war, war | war,True,True
+translation,friend,நண்பன்,3,ந | ண்ப | ன், friend | friend, friend | friend,True,False
+translation,enemy,எதிரி,3,எ | திர | ி, enemy | enemy, enemy | enemy,True,True
+translation,doctor,மருத்துவர்,3,மரு | த்து | வர், doctor | doctor, doctor | doctor,True,False
+translation,medicine,மருந்து,2,மரு | ந்து, medicine | medicine, medicine | medicine,True,True
+translation,flag,கொடி,2,கொ | டி, flag | flag, flag | flag,True,True
+translation,color,நிறம்,3,ந | ிற | ம், color | color, color | color,True,True
+translation,red,சிவப்பு,2,சிவ | ப்பு,red |  red,red |  red,True,True
+translation,black,கருப்பு,2,கரு | ப்பு, black | black, black | black,True,True
+translation,white,வெள்ளை,2,வெ | ள்ளை, white | white, white | white,True,True
+translation,green,பச்சை,2,ப | ச்சை, green | green, green | green,True,True
+translation,blue,நீலம்,2,நீ | லம், blue | blue, blue | blue,True,True
+translation,language,மொழி,1,மொழி, language | language, language | language,True,True
+translation,paper,காகிதம்,3,க | ாகி | தம், paper | paper, paper | paper,True,True
+translation,clock,கடிகாரம்,3,க | டிக | ாரம், clock | clock, clock | clock,True,False
+translation,key,சாவி,2,சா | வி, key | key, key | key,True,False
+translation,wall,சுவர்,2,சு | வர், wall | wall, wall | wall,True,False
+translation,roof,கூரை,2,கூ | ரை, roof | roof, roof | roof,True,False
+translation,field,வயல்,2,வய | ல், field | field, field | field,True,False
+translation,farmer,விவசாயி,3,வி | வசாய | ி, farmer | farmer, farmer | farmer,True,True
+translation,rope,கயிறு,3,க | ய | ிறு, rope | rope, rope | rope,True,False
+translation,cloth,துணி,2,து | ணி, cloth | cloth, cloth | cloth,True,False
+translation,shirt,சட்டை,2,ச | ட்டை, shirt | shirt, shirt | shirt,True,False
+translation,umbrella,குடை,2,கு | டை, umbrella | umbrella, umbrella | umbrella,True,False
+translation,smoke,புகை,2,புக | ை, smoke | smoke, smoke | smoke,True,True
+translation,light,ஒளி,2,ஒ | ளி, light | light, light | light,True,True
+translation,shadow,நிழல்,3,நி | ழ | ல், shadow | shadow, shadow | shadow,True,True
+translation,dream,கனவு,3,க | ன | வு, dream | dream, dream | dream,True,True
+translation,truth,உண்மை,2,உ | ண்மை, truth | truth, truth | truth,True,True
+translation,love,அன்பு,3,அ | ன்ப | ு, love | love, love | love,True,True
+translation,fear,பயம்,2,ப | யம், fear | fear, fear | fear,True,False
+translation,bridge,பாலம்,2,பால | ம்,bridge |  bridge,bridge |  bridge,True,True
+translation,lake,ஏரி,2,ஏ | ரி, lake | lake, lake | lake,True,False
+translation,garden,தோட்டம்,2,தோ | ட்டம், garden | garden, garden | garden,True,True
+translation,mango,மாம்பழம்,4,மா | ம்ப | ழ | ம், mango | mango, mango | mango,True,True
+translation,coconut,தேங்காய்,2,தே | ங்காய், coconut | coconut, coconut | coconut,True,False
+translation,banana,வாழைப்பழம்,4,வா | ழை | ப்பழ | ம், banana | banana, banana | banana,True,False
+translation,onion,வெங்காயம்,3,வெ | ங்க | ாயம், onion | onion, onion | onion,True,True
+translation,tea,தேநீர்,2,தே | நீர், tea | tea, tea | tea,True,False
+translation,goat,ஆடு,2,ஆ | டு, goat | goat, goat | goat,True,True
+translation,chicken,கோழி,2,கோ | ழி, chicken | chicken, chicken | chicken,True,True
+translation,crow,காகம்,3,க | ாக | ம், crow | crow, crow | crow,True,False
+translation,peacock,மயில்,2,ம | யில்,pe |  peacock, peacock,True,False
+translation,parrot,கிளி,2,கி | ளி, parrot | parrot, parrot | parrot,True,False
+translation,ant,எறும்பு,3,எ | றும் | பு,ant |  ant,ant |  ant,True,False
+translation,spider,சிலந்தி,2,சில | ந்தி, spider | spider, spider | spider,True,False
+translation,butterfly,பட்டாம்பூச்சி,5,பட்ட | ா | ம்ப | ூ | ச்சி, butterfly | butterfly, butterfly | butterfly,True,False
+translation,bone,எலும்பு,3,எ | லும் | பு, bone | bone, bone | bone,True,True
+translation,skin,தோல்,2,தோ | ல், skin | skin, skin | skin,True,True
+translation,tongue,நாக்கு,2,நா | க்கு, tongue | tong, tongue | tong,True,False
+translation,finger,விரல்,2,விர | ல், finger | finger, finger | finger,True,True
+translation,neck,கழுத்து,3,க | ழு | த்து, neck | neck, neck | neck,True,False
+translation,stomach,வயிறு,2,வய | ிறு,st |  stomach, stomach,True,False
+repetition,water,தண்ணீர்,3,த | ண்ண | ீர், water | water, water | water,True,True
+repetition,tree,மரம்,2,ம | ரம், tree | tree, tree | tree,True,True
+repetition,house,வீடு,2,வீ | டு, house | house, house | house,True,True
+repetition,dog,நாய்,2,ந | ாய், dog | dog, dog | dog,True,True
+repetition,cat,பூனை,2,பூ | னை, cat | cat, cat | cat,True,True
+repetition,sun,சூரியன்,3,சூ | ரிய | ன், sun | sun, sun | sun,True,True
+repetition,moon,நிலா,2,நில | ா, moon | moon, moon | moon,True,True
+repetition,star,நட்சத்திரம்,3,ந | ட்சத்திர | ம், star | star, star | star,True,True
+repetition,river,ஆறு,2,ஆ | று,river |  river,river |  river,True,True
+repetition,mountain,மலை,1,மலை, mountain | mountain, mountain | mountain,True,True
+repetition,sea,கடல்,2,கட | ல், sea | sea, sea | sea,True,True
+repetition,rain,மழை,2,ம | ழை,rain |  rain,rain |  rain,True,True
+repetition,fire,நெருப்பு,3,நெ | ரு | ப்பு, fire | fire, fire | fire,True,True
+repetition,flower,பூ,1,பூ, flower | flower, flower | flower,True,True
+repetition,fruit,பழம்,3,ப | ழ | ம், fruit | fruit, fruit | fruit,True,True
+repetition,milk,பால்,1,பால், milk | milk, milk | milk,True,True
+repetition,rice,அரிசி,3,அ | ரி | சி, rice | rice, rice | rice,True,True
+repetition,salt,உப்பு,2,உ | ப்பு, salt | salt, salt | salt,True,True
+repetition,eye,கண்,2,க | ண், eye | eye, eye | eye,True,True
+repetition,ear,காது,2,கா | து,ear |  ear,ear |  ear,True,True
+repetition,nose,மூக்கு,2,மூ | க்கு, nose | nose, nose | nose,True,True
+repetition,hand,கை,1,கை, hand | hand, hand | hand,True,True
+repetition,leg,கால்,2,க | ால்,leg |  leg,leg |  leg,True,True
+repetition,head,தலை,1,தலை, head | head, head | head,True,True
+repetition,mouth,வாய்,1,வாய், mouth | mouth, mouth | mouth,True,True
+repetition,tooth,பல்,2,ப | ல், tooth | tooth, tooth | tooth,True,True
+repetition,hair,முடி,1,முடி, hair | hair, hair | hair,True,True
+repetition,heart,இதயம்,2,இத | யம், heart | heart, heart | heart,True,True
+repetition,blood,இரத்தம்,2,இர | த்தம், blood | blood, blood | blood,True,True
+repetition,bird,பறவை,3,ப | ற | வை, bird | bird, bird | bird,True,True
+repetition,fish,மீன்,2,மீ | ன், fish | fish, fish | fish,True,True
+repetition,cow,பசு,1,பசு, cow | cow, cow | cow,True,True
+repetition,horse,குதிரை,3,கு | திர | ை, horse | horse, horse | horse,True,True
+repetition,elephant,யானை,3,ய | ான | ை, elephant | elephant, elephant | elephant,True,True
+repetition,tiger,புலி,2,பு | லி, tiger | tiger, tiger | tiger,True,True
+repetition,lion,சிங்கம்,2,சி | ங்கம், lion | lion, lion | lion,True,True
+repetition,snake,பாம்பு,2,பா | ம்பு, snake | snake, snake | snake,True,True
+repetition,monkey,குரங்கு,3,கு | ர | ங்கு, monkey | monkey, monkey | monkey,True,True
+repetition,book,புத்தகம்,3,பு | த்த | கம், book | book, book | book,True,True
+repetition,school,பள்ளி,2,ப | ள்ளி, school | school, school | school,True,True
+repetition,teacher,ஆசிரியர்,2,ஆ | சிரியர், teacher | teacher, teacher | teacher,True,True
+repetition,student,மாணவர்,2,மாண | வர், student | student, student | student,True,True
+repetition,mother,தாய்,2,த | ாய், mother | mother, mother | mother,True,True
+repetition,father,தந்தை,2,த | ந்தை, father | father, father | father,True,True
+repetition,brother,சகோதரன்,4,ச | கோ | த | ரன், brother | brother, brother | brother,True,True
+repetition,sister,சகோதரி,4,ச | கோ | த | ரி, sister | sister, sister | sister,True,True
+repetition,child,குழந்தை,2,குழந்த | ை, child | child, child | child,True,True
+repetition,king,அரசன்,3,அ | ர | சன்,king |  king,king |  king,True,True
+repetition,queen,அரசி,3,அ | ர | சி, queen | queen, queen | queen,True,True
+repetition,road,சாலை,1,சாலை, road | road, road | road,True,True
+repetition,village,கிராமம்,3,கிர | ாம | ம், village | village, village | village,True,True
+repetition,city,நகரம்,2,நக | ரம், city | city, city | city,True,True
+repetition,country,நாடு,1,நாடு, country | country, country | country,True,True
+repetition,door,கதவு,3,க | த | வு, door | door, door | door,True,True
+repetition,window,ஜன்னல்,3,ஜ | ன்ன | ல், window | window, window | window,True,True
+repetition,chair,நாற்காலி,3,நா | ற்க | ாலி, chair | chair, chair | chair,True,True
+repetition,table,மேசை,2,மே | சை, table | table, table | table,True,True
+repetition,bed,படுக்கை,3,ப | டுக்க | ை, bed | bed, bed | bed,True,True
+repetition,knife,கத்தி,2,க | த்தி, knife | knife, knife | knife,True,True
+repetition,money,பணம்,2,ப | ணம், money | money, money | money,True,True
+repetition,gold,தங்கம்,2,த | ங்கம், gold | gold, gold | gold,True,True
+repetition,iron,இரும்பு,2,இ | ரும்பு,iron |  iron,iron |  iron,True,True
+repetition,stone,கல்,1,கல், stone | stone, stone | stone,True,True
+repetition,sand,மணல்,2,மண | ல், sand | sand, sand | sand,True,True
+repetition,wind,காற்று,1,காற்று, wind | wind, wind | wind,True,True
+repetition,sky,வானம்,2,வான | ம், sky | sky, sky | sky,True,True
+repetition,cloud,மேகம்,2,மே | கம், cloud | cloud, cloud | cloud,True,True
+repetition,night,இரவு,2,இர | வு, night | night, night | night,True,True
+repetition,morning,காலை,2,கா | லை, morning | morning, morning | morning,True,True
+repetition,evening,மாலை,2,மா | லை, evening | evening, evening | evening,True,True
+repetition,year,ஆண்டு,2,ஆ | ண்டு, year | year, year | year,True,True
+repetition,time,நேரம்,2,நே | ரம், time | time, time | time,True,True
+repetition,name,பெயர்,2,பெ | யர்,name |  name,name |  name,True,True
+repetition,word,சொல்,2,சொ | ல்,word |  word,word |  word,True,True
+repetition,song,பாடல்,2,பா | டல், song | song, song | song,True,True
+repetition,dance,நடனம்,2,நட | னம், dance | dance, dance | dance,True,True
+repetition,food,உணவு,3,உ | ண | வு, food | food, food | food,True,True
+repetition,egg,முட்டை,2,மு | ட்டை, egg | egg, egg | egg,True,True
+repetition,sugar,சர்க்கரை,3,ச | ர்க்க | ரை, sugar | sugar, sugar | sugar,True,True
+repetition,oil,எண்ணெய்,3,எ | ண்ண | ெய், oil | oil, oil | oil,True,True
+repetition,honey,தேன்,2,த | ேன், honey | honey, honey | honey,True,True
+repetition,leaf,இலை,2,இ | லை, leaf | leaf, leaf | leaf,True,True
+repetition,seed,விதை,2,வி | தை, seed | seed, seed | seed,True,True
+repetition,root,வேர்,2,வே | ர், root | root, root | root,True,True
+repetition,forest,காடு,2,கா | டு, forest | forest, forest | forest,True,True
+repetition,island,தீவு,2,தீ | வு, island | island, island | island,True,True
+repetition,ship,கப்பல்,3,க | ப்ப | ல்,ship |  ship,ship |  ship,True,True
+repetition,boat,படகு,2,பட | கு, boat | boat, boat | boat,True,True
+repetition,god,கடவுள்,3,கட | வு | ள், god | god, god | god,True,True
+repetition,temple,கோயில்,2,கோ | யில்,tem |  temple, temple,True,True
+repetition,war,போர்,2,போ | ர், war | war, war | war,True,True
+repetition,friend,நண்பன்,3,ந | ண்ப | ன், friend | friend, friend | friend,True,True
+repetition,enemy,எதிரி,3,எ | திர | ி, enemy | enemy, enemy | enemy,True,True
+repetition,doctor,மருத்துவர்,3,மரு | த்து | வர், doctor | doctor, doctor | doctor,True,True
+repetition,medicine,மருந்து,2,மரு | ந்து, medicine | medicine, medicine | medicine,True,True
+repetition,flag,கொடி,2,கொ | டி, flag | flag, flag | flag,True,True
+repetition,color,நிறம்,3,ந | ிற | ம், color | color, color | color,True,True
+repetition,red,சிவப்பு,2,சிவ | ப்பு,red |  red,red |  red,True,True
+repetition,black,கருப்பு,2,கரு | ப்பு, black | black, black | black,True,True
+repetition,white,வெள்ளை,2,வெ | ள்ளை, white | white, white | white,True,True
+repetition,green,பச்சை,2,ப | ச்சை, green | green, green | green,True,True
+repetition,blue,நீலம்,2,நீ | லம், blue | blue, blue | blue,True,True
+repetition,language,மொழி,1,மொழி, language | language, language | language,True,True
+repetition,paper,காகிதம்,3,க | ாகி | தம், paper | paper, paper | paper,True,True
+repetition,clock,கடிகாரம்,3,க | டிக | ாரம், clock | clock, clock | clock,True,True
+repetition,key,சாவி,2,சா | வி, key | key, key | key,True,True
+repetition,wall,சுவர்,2,சு | வர், wall | wall, wall | wall,True,True
+repetition,roof,கூரை,2,கூ | ரை, roof | roof, roof | roof,True,True
+repetition,field,வயல்,2,வய | ல், field | field, field | field,True,True
+repetition,farmer,விவசாயி,3,வி | வசாய | ி, farmer | farmer, farmer | farmer,True,True
+repetition,rope,கயிறு,3,க | ய | ிறு, rope | rope, rope | rope,True,True
+repetition,cloth,துணி,2,து | ணி, cloth | cloth, cloth | cloth,True,True
+repetition,shirt,சட்டை,2,ச | ட்டை, shirt | shirt, shirt | shirt,True,True
+repetition,umbrella,குடை,2,கு | டை, umbrella | umbrella, umbrella | umbrella,True,True
+repetition,smoke,புகை,2,புக | ை, smoke | smoke, smoke | smoke,True,True
+repetition,light,ஒளி,2,ஒ | ளி, light | light, light | light,True,True
+repetition,shadow,நிழல்,3,நி | ழ | ல், shadow | shadow, shadow | shadow,True,True
+repetition,dream,கனவு,3,க | ன | வு, dream | dream, dream | dream,True,True
+repetition,truth,உண்மை,2,உ | ண்மை, truth | truth, truth | truth,True,True
+repetition,love,அன்பு,3,அ | ன்ப | ு, love | love, love | love,True,True
+repetition,fear,பயம்,2,ப | யம், fear | fear, fear | fear,True,True
+repetition,bridge,பாலம்,2,பால | ம்,bridge |  bridge,bridge |  bridge,True,True
+repetition,lake,ஏரி,2,ஏ | ரி, lake | lake, lake | lake,True,True
+repetition,garden,தோட்டம்,2,தோ | ட்டம், garden | garden, garden | garden,True,True
+repetition,mango,மாம்பழம்,4,மா | ம்ப | ழ | ம், mango | mango, mango | mango,True,True
+repetition,coconut,தேங்காய்,2,தே | ங்காய், coconut | coconut, coconut | coconut,True,True
+repetition,banana,வாழைப்பழம்,4,வா | ழை | ப்பழ | ம், banana | banana, banana | banana,True,True
+repetition,onion,வெங்காயம்,3,வெ | ங்க | ாயம், onion | onion, onion | onion,True,True
+repetition,tea,தேநீர்,2,தே | நீர், tea | tea, tea | tea,True,True
+repetition,goat,ஆடு,2,ஆ | டு, goat | goat, goat | goat,True,True
+repetition,chicken,கோழி,2,கோ | ழி, chicken | chicken, chicken | chicken,True,True
+repetition,crow,காகம்,3,க | ாக | ம், crow | crow, crow | crow,True,True
+repetition,peacock,மயில்,2,ம | யில்,pe |  peacock, peacock,True,True
+repetition,parrot,கிளி,2,கி | ளி, parrot | parrot, parrot | parrot,True,True
+repetition,ant,எறும்பு,3,எ | றும் | பு,ant |  ant,ant |  ant,True,True
+repetition,spider,சிலந்தி,2,சில | ந்தி, spider | spider, spider | spider,True,True
+repetition,butterfly,பட்டாம்பூச்சி,5,பட்ட | ா | ம்ப | ூ | ச்சி, butterfly | butterfly, butterfly | butterfly,True,True
+repetition,bone,எலும்பு,3,எ | லும் | பு, bone | bone, bone | bone,True,True
+repetition,skin,தோல்,2,தோ | ல், skin | skin, skin | skin,True,True
+repetition,tongue,நாக்கு,2,நா | க்கு, tongue | tong, tongue | tong,True,True
+repetition,finger,விரல்,2,விர | ல், finger | finger, finger | finger,True,True
+repetition,neck,கழுத்து,3,க | ழு | த்து, neck | neck, neck | neck,True,True
+repetition,stomach,வயிறு,2,வய | ிறு,st |  stomach, stomach,True,True
+cloze,water,தண்ணீர்,3,த | ண்ண | ீர், water | water, water | water,True,False
+cloze,tree,மரம்,2,ம | ரம், tree | tree, tree | tree,True,False
+cloze,house,வீடு,2,வீ | டு, house | house, house | house,True,True
+cloze,dog,நாய்,2,ந | ாய், dog | dog, dog | dog,True,True
+cloze,cat,பூனை,2,பூ | னை, cat | cat, cat | cat,True,False
+cloze,sun,சூரியன்,3,சூ | ரிய | ன், sun | sun, sun | sun,True,True
+cloze,moon,நிலா,2,நில | ா, moon | moon, moon | moon,True,True
+cloze,star,நட்சத்திரம்,3,ந | ட்சத்திர | ம், star | star, star | star,True,True
+cloze,river,ஆறு,2,ஆ | று,river |  river,river |  river,True,False
+cloze,mountain,மலை,1,மலை, mountain | mountain, mountain | mountain,True,True
+cloze,sea,கடல்,2,கட | ல், sea | sea, sea | sea,True,True
+cloze,rain,மழை,2,ம | ழை,rain |  rain,rain |  rain,True,True
+cloze,fire,நெருப்பு,3,நெ | ரு | ப்பு, fire | fire, fire | fire,True,False
+cloze,flower,பூ,1,பூ, flower | flower, flower | flower,True,True
+cloze,fruit,பழம்,3,ப | ழ | ம், fruit | fruit, fruit | fruit,True,True
+cloze,milk,பால்,1,பால், milk | milk, milk | milk,True,True
+cloze,rice,அரிசி,3,அ | ரி | சி, rice | rice, rice | rice,True,False
+cloze,salt,உப்பு,2,உ | ப்பு, salt | salt, salt | salt,True,True
+cloze,eye,கண்,2,க | ண், eye | eye, eye | eye,True,True
+cloze,ear,காது,2,கா | து,ear |  ear,ear |  ear,True,False
+cloze,nose,மூக்கு,2,மூ | க்கு, nose | nose, nose | nose,True,True
+cloze,hand,கை,1,கை, hand | hand, hand | hand,True,True
+cloze,leg,கால்,2,க | ால்,leg |  leg,leg |  leg,True,False
+cloze,head,தலை,1,தலை, head | head, head | head,True,False
+cloze,mouth,வாய்,1,வாய், mouth | mouth, mouth | mouth,True,True
+cloze,tooth,பல்,2,ப | ல், tooth | tooth, tooth | tooth,True,False
+cloze,hair,முடி,1,முடி, hair | hair, hair | hair,True,True
+cloze,heart,இதயம்,2,இத | யம், heart | heart, heart | heart,True,True
+cloze,blood,இரத்தம்,2,இர | த்தம், blood | blood, blood | blood,True,True
+cloze,bird,பறவை,3,ப | ற | வை, bird | bird, bird | bird,True,True
+cloze,fish,மீன்,2,மீ | ன், fish | fish, fish | fish,True,True
+cloze,cow,பசு,1,பசு, cow | cow, cow | cow,True,True
+cloze,horse,குதிரை,3,கு | திர | ை, horse | horse, horse | horse,True,True
+cloze,elephant,யானை,3,ய | ான | ை, elephant | elephant, elephant | elephant,True,False
+cloze,tiger,புலி,2,பு | லி, tiger | tiger, tiger | tiger,True,False
+cloze,lion,சிங்கம்,2,சி | ங்கம், lion | lion, lion | lion,True,False
+cloze,snake,பாம்பு,2,பா | ம்பு, snake | snake, snake | snake,True,False
+cloze,monkey,குரங்கு,3,கு | ர | ங்கு, monkey | monkey, monkey | monkey,True,False
+cloze,book,புத்தகம்,3,பு | த்த | கம், book | book, book | book,True,False
+cloze,school,பள்ளி,2,ப | ள்ளி, school | school, school | school,True,True
+cloze,teacher,ஆசிரியர்,2,ஆ | சிரியர், teacher | teacher, teacher | teacher,True,True
+cloze,student,மாணவர்,2,மாண | வர், student | student, student | student,True,True
+cloze,mother,தாய்,2,த | ாய், mother | mother, mother | mother,True,False
+cloze,father,தந்தை,2,த | ந்தை, father | father, father | father,True,False
+cloze,brother,சகோதரன்,4,ச | கோ | த | ரன், brother | brother, brother | brother,True,False
+cloze,sister,சகோதரி,4,ச | கோ | த | ரி, sister | sister, sister | sister,True,True
+cloze,child,குழந்தை,2,குழந்த | ை, child | child, child | child,True,True
+cloze,king,அரசன்,3,அ | ர | சன்,king |  king,king |  king,True,False
+cloze,queen,அரசி,3,அ | ர | சி, queen | queen, queen | queen,True,False
+cloze,road,சாலை,1,சாலை, road | road, road | road,True,True
+cloze,village,கிராமம்,3,கிர | ாம | ம், village | village, village | village,True,True
+cloze,city,நகரம்,2,நக | ரம், city | city, city | city,True,True
+cloze,door,கதவு,3,க | த | வு, door | door, door | door,True,True
+cloze,window,ஜன்னல்,3,ஜ | ன்ன | ல், window | window, window | window,True,False
+cloze,chair,நாற்காலி,3,நா | ற்க | ாலி, chair | chair, chair | chair,True,False
+cloze,table,மேசை,2,மே | சை, table | table, table | table,True,False
+cloze,bed,படுக்கை,3,ப | டுக்க | ை, bed | bed, bed | bed,True,False
+cloze,knife,கத்தி,2,க | த்தி, knife | knife, knife | knife,True,True
+cloze,money,பணம்,2,ப | ணம், money | money, money | money,True,True
+cloze,gold,தங்கம்,2,த | ங்கம், gold | gold, gold | gold,True,True
+cloze,iron,இரும்பு,2,இ | ரும்பு,iron |  iron,iron |  iron,True,True
+cloze,stone,கல்,1,கல், stone | stone, stone | stone,True,True
+cloze,sand,மணல்,2,மண | ல், sand | sand, sand | sand,True,True
+cloze,wind,காற்று,1,காற்று, wind | wind, wind | wind,True,True
+cloze,sky,வானம்,2,வான | ம், sky | sky, sky | sky,True,True
+cloze,cloud,மேகம்,2,மே | கம், cloud | cloud, cloud | cloud,True,False
+cloze,night,இரவு,2,இர | வு, night | night, night | night,True,True
+cloze,morning,காலை,2,கா | லை, morning | morning, morning | morning,True,True
+cloze,evening,மாலை,2,மா | லை, evening | evening, evening | evening,True,False
+cloze,year,ஆண்டு,2,ஆ | ண்டு, year | year, year | year,True,True
+cloze,egg,முட்டை,2,மு | ட்டை, egg | egg, egg | egg,True,True
+cloze,sugar,சர்க்கரை,3,ச | ர்க்க | ரை, sugar | sugar, sugar | sugar,True,True
+cloze,oil,எண்ணெய்,3,எ | ண்ண | ெய், oil | oil, oil | oil,True,False
+cloze,honey,தேன்,2,த | ேன், honey | honey, honey | honey,True,False
+cloze,leaf,இலை,2,இ | லை, leaf | leaf, leaf | leaf,True,True
+cloze,seed,விதை,2,வி | தை, seed | seed, seed | seed,True,True
+cloze,root,வேர்,2,வே | ர், root | root, root | root,True,False
+cloze,forest,காடு,2,கா | டு, forest | forest, forest | forest,True,False
+cloze,island,தீவு,2,தீ | வு, island | island, island | island,True,True
+cloze,ship,கப்பல்,3,க | ப்ப | ல்,ship |  ship,ship |  ship,True,True
+cloze,boat,படகு,2,பட | கு, boat | boat, boat | boat,True,False
+cloze,god,கடவுள்,3,கட | வு | ள், god | god, god | god,True,True
+cloze,temple,கோயில்,2,கோ | யில்,tem |  temple, temple,True,True
+cloze,war,போர்,2,போ | ர், war | war, war | war,True,True
+cloze,friend,நண்பன்,3,ந | ண்ப | ன், friend | friend, friend | friend,True,False
+cloze,doctor,மருத்துவர்,3,மரு | த்து | வர், doctor | doctor, doctor | doctor,True,True
+cloze,medicine,மருந்து,2,மரு | ந்து, medicine | medicine, medicine | medicine,True,True
+cloze,flag,கொடி,2,கொ | டி, flag | flag, flag | flag,True,True
+cloze,clock,கடிகாரம்,3,க | டிக | ாரம், clock | clock, clock | clock,True,False
+cloze,key,சாவி,2,சா | வி, key | key, key | key,True,False
+cloze,wall,சுவர்,2,சு | வர், wall | wall, wall | wall,True,True
+cloze,roof,கூரை,2,கூ | ரை, roof | roof, roof | roof,True,False
+cloze,field,வயல்,2,வய | ல், field | field, field | field,True,True
+cloze,farmer,விவசாயி,3,வி | வசாய | ி, farmer | farmer, farmer | farmer,True,True
+cloze,rope,கயிறு,3,க | ய | ிறு, rope | rope, rope | rope,True,True
+cloze,cloth,துணி,2,து | ணி, cloth | cloth, cloth | cloth,True,False
+cloze,shirt,சட்டை,2,ச | ட்டை, shirt | shirt, shirt | shirt,True,True
+cloze,umbrella,குடை,2,கு | டை, umbrella | umbrella, umbrella | umbrella,True,True
+cloze,smoke,புகை,2,புக | ை, smoke | smoke, smoke | smoke,True,True
+cloze,shadow,நிழல்,3,நி | ழ | ல், shadow | shadow, shadow | shadow,True,False
+cloze,dream,கனவு,3,க | ன | வு, dream | dream, dream | dream,True,False
+cloze,bridge,பாலம்,2,பால | ம்,bridge |  bridge,bridge |  bridge,True,True
+cloze,lake,ஏரி,2,ஏ | ரி, lake | lake, lake | lake,True,False
+cloze,garden,தோட்டம்,2,தோ | ட்டம், garden | garden, garden | garden,True,True
+cloze,mango,மாம்பழம்,4,மா | ம்ப | ழ | ம், mango | mango, mango | mango,True,False
+cloze,coconut,தேங்காய்,2,தே | ங்காய், coconut | coconut, coconut | coconut,True,False
+cloze,banana,வாழைப்பழம்,4,வா | ழை | ப்பழ | ம், banana | banana, banana | banana,True,False
+cloze,onion,வெங்காயம்,3,வெ | ங்க | ாயம், onion | onion, onion | onion,True,True
+cloze,tea,தேநீர்,2,தே | நீர், tea | tea, tea | tea,True,False
+cloze,goat,ஆடு,2,ஆ | டு, goat | goat, goat | goat,True,False
+cloze,chicken,கோழி,2,கோ | ழி, chicken | chicken, chicken | chicken,True,False
+cloze,crow,காகம்,3,க | ாக | ம், crow | crow, crow | crow,True,True
+cloze,peacock,மயில்,2,ம | யில்,pe |  peacock, peacock,True,False
+cloze,parrot,கிளி,2,கி | ளி, parrot | parrot, parrot | parrot,True,False
+cloze,ant,எறும்பு,3,எ | றும் | பு,ant |  ant,ant |  ant,True,False
+cloze,spider,சிலந்தி,2,சில | ந்தி, spider | spider, spider | spider,True,False
+cloze,butterfly,பட்டாம்பூச்சி,5,பட்ட | ா | ம்ப | ூ | ச்சி, butterfly | butterfly, butterfly | butterfly,True,False
+cloze,bone,எலும்பு,3,எ | லும் | பு, bone | bone, bone | bone,True,True
+cloze,tongue,நாக்கு,2,நா | க்கு, tongue | tong, tongue | tong,True,False
+cloze,finger,விரல்,2,விர | ல், finger | finger, finger | finger,True,True
+cloze,neck,கழுத்து,3,க | ழு | த்து, neck | neck, neck | neck,True,True
+cloze,stomach,வயிறு,2,வய | ிறு,st |  stomach, stomach,True,False
+en_control,water,தண்ணீர்,1,water, water | water, water | water,True,True
+en_control,tree,மரம்,1,tree, tree | tree, tree | tree,True,True
+en_control,house,வீடு,1,house, house | house, house | house,True,True
+en_control,dog,நாய்,1,dog, dog | dog, dog | dog,True,True
+en_control,cat,பூனை,1,cat, cat | cat, cat | cat,True,True
+en_control,sun,சூரியன்,1,sun, sun | sun, sun | sun,True,True
+en_control,moon,நிலா,1,moon, moon | moon, moon | moon,True,True
+en_control,star,நட்சத்திரம்,1,star, star | star, star | star,True,True
+en_control,river,ஆறு,1,river,river |  river,river |  river,True,True
+en_control,mountain,மலை,1,mountain, mountain | mountain, mountain | mountain,True,True
+en_control,sea,கடல்,1,sea, sea | sea, sea | sea,True,True
+en_control,rain,மழை,1,rain,rain |  rain,rain |  rain,True,True
+en_control,fire,நெருப்பு,1,fire, fire | fire, fire | fire,True,True
+en_control,flower,பூ,1,flower, flower | flower, flower | flower,True,True
+en_control,fruit,பழம்,1,fruit, fruit | fruit, fruit | fruit,True,True
+en_control,milk,பால்,1,milk, milk | milk, milk | milk,True,True
+en_control,rice,அரிசி,1,rice, rice | rice, rice | rice,True,True
+en_control,salt,உப்பு,1,salt, salt | salt, salt | salt,True,True
+en_control,eye,கண்,1,eye, eye | eye, eye | eye,True,True
+en_control,ear,காது,1,ear,ear |  ear,ear |  ear,True,True
+en_control,nose,மூக்கு,1,nose, nose | nose, nose | nose,True,True
+en_control,hand,கை,1,hand, hand | hand, hand | hand,True,True
+en_control,leg,கால்,1,leg,leg |  leg,leg |  leg,True,True
+en_control,head,தலை,1,head, head | head, head | head,True,True
+en_control,mouth,வாய்,1,mouth, mouth | mouth, mouth | mouth,True,True
+en_control,tooth,பல்,1,tooth, tooth | tooth, tooth | tooth,True,True
+en_control,hair,முடி,1,hair, hair | hair, hair | hair,True,True
+en_control,heart,இதயம்,1,heart, heart | heart, heart | heart,True,True
+en_control,blood,இரத்தம்,1,blood, blood | blood, blood | blood,True,True
+en_control,bird,பறவை,1,bird, bird | bird, bird | bird,True,True
+en_control,fish,மீன்,1,fish, fish | fish, fish | fish,True,True
+en_control,cow,பசு,1,cow, cow | cow, cow | cow,True,True
+en_control,horse,குதிரை,1,horse, horse | horse, horse | horse,True,True
+en_control,elephant,யானை,1,elephant, elephant | elephant, elephant | elephant,True,True
+en_control,tiger,புலி,1,tiger, tiger | tiger, tiger | tiger,True,True
+en_control,lion,சிங்கம்,1,lion, lion | lion, lion | lion,True,True
+en_control,snake,பாம்பு,1,snake, snake | snake, snake | snake,True,True
+en_control,monkey,குரங்கு,1,monkey, monkey | monkey, monkey | monkey,True,True
+en_control,book,புத்தகம்,1,book, book | book, book | book,True,True
+en_control,school,பள்ளி,1,school, school | school, school | school,True,True
+en_control,teacher,ஆசிரியர்,1,teacher, teacher | teacher, teacher | teacher,True,True
+en_control,student,மாணவர்,1,student, student | student, student | student,True,True
+en_control,mother,தாய்,1,mother, mother | mother, mother | mother,True,True
+en_control,father,தந்தை,1,father, father | father, father | father,True,True
+en_control,brother,சகோதரன்,1,brother, brother | brother, brother | brother,True,True
+en_control,sister,சகோதரி,1,sister, sister | sister, sister | sister,True,True
+en_control,child,குழந்தை,1,child, child | child, child | child,True,True
+en_control,king,அரசன்,1,king,king |  king,king |  king,True,True
+en_control,queen,அரசி,1,queen, queen | queen, queen | queen,True,True
+en_control,road,சாலை,1,road, road | road, road | road,True,True
+en_control,village,கிராமம்,1,village, village | village, village | village,True,True
+en_control,city,நகரம்,1,city, city | city, city | city,True,True
+en_control,country,நாடு,1,country, country | country, country | country,True,True
+en_control,door,கதவு,1,door, door | door, door | door,True,True
+en_control,window,ஜன்னல்,1,window, window | window, window | window,True,True
+en_control,chair,நாற்காலி,1,chair, chair | chair, chair | chair,True,True
+en_control,table,மேசை,1,table, table | table, table | table,True,True
+en_control,bed,படுக்கை,1,bed, bed | bed, bed | bed,True,True
+en_control,knife,கத்தி,1,knife, knife | knife, knife | knife,True,True
+en_control,money,பணம்,1,money, money | money, money | money,True,True
+en_control,gold,தங்கம்,1,gold, gold | gold, gold | gold,True,True
+en_control,iron,இரும்பு,1,iron,iron |  iron,iron |  iron,True,True
+en_control,stone,கல்,1,stone, stone | stone, stone | stone,True,True
+en_control,sand,மணல்,1,sand, sand | sand, sand | sand,True,True
+en_control,wind,காற்று,1,wind, wind | wind, wind | wind,True,True
+en_control,sky,வானம்,1,sky, sky | sky, sky | sky,True,True
+en_control,cloud,மேகம்,1,cloud, cloud | cloud, cloud | cloud,True,True
+en_control,night,இரவு,1,night, night | night, night | night,True,True
+en_control,morning,காலை,1,morning, morning | morning, morning | morning,True,True
+en_control,evening,மாலை,1,evening, evening | evening, evening | evening,True,True
+en_control,year,ஆண்டு,1,year, year | year, year | year,True,True
+en_control,time,நேரம்,1,time, time | time, time | time,True,True
+en_control,name,பெயர்,1,name,name |  name,name |  name,True,True
+en_control,word,சொல்,1,word,word |  word,word |  word,True,True
+en_control,song,பாடல்,1,song, song | song, song | song,True,True
+en_control,dance,நடனம்,1,dance, dance | dance, dance | dance,True,True
+en_control,food,உணவு,1,food, food | food, food | food,True,True
+en_control,egg,முட்டை,1,egg, egg | egg, egg | egg,True,True
+en_control,sugar,சர்க்கரை,1,sugar, sugar | sugar, sugar | sugar,True,True
+en_control,oil,எண்ணெய்,1,oil, oil | oil, oil | oil,True,True
+en_control,honey,தேன்,1,honey, honey | honey, honey | honey,True,True
+en_control,leaf,இலை,1,leaf, leaf | leaf, leaf | leaf,True,True
+en_control,seed,விதை,1,seed, seed | seed, seed | seed,True,True
+en_control,root,வேர்,1,root, root | root, root | root,True,True
+en_control,forest,காடு,1,forest, forest | forest, forest | forest,True,True
+en_control,island,தீவு,1,island, island | island, island | island,True,True
+en_control,ship,கப்பல்,1,ship,ship |  ship,ship |  ship,True,True
+en_control,boat,படகு,1,boat, boat | boat, boat | boat,True,True
+en_control,god,கடவுள்,1,god, god | god, god | god,True,True
+en_control,temple,கோயில்,2,tem | ple,tem |  temple, temple,True,True
+en_control,war,போர்,1,war, war | war, war | war,True,True
+en_control,friend,நண்பன்,1,friend, friend | friend, friend | friend,True,True
+en_control,enemy,எதிரி,1,enemy, enemy | enemy, enemy | enemy,True,True
+en_control,doctor,மருத்துவர்,1,doctor, doctor | doctor, doctor | doctor,True,True
+en_control,medicine,மருந்து,1,medicine, medicine | medicine, medicine | medicine,True,True
+en_control,flag,கொடி,1,flag, flag | flag, flag | flag,True,True
+en_control,color,நிறம்,1,color, color | color, color | color,True,True
+en_control,red,சிவப்பு,1,red,red |  red,red |  red,True,True
+en_control,black,கருப்பு,1,black, black | black, black | black,True,True
+en_control,white,வெள்ளை,1,white, white | white, white | white,True,True
+en_control,green,பச்சை,1,green, green | green, green | green,True,True
+en_control,blue,நீலம்,1,blue, blue | blue, blue | blue,True,True
+en_control,language,மொழி,1,language, language | language, language | language,True,True
+en_control,paper,காகிதம்,1,paper, paper | paper, paper | paper,True,True
+en_control,clock,கடிகாரம்,1,clock, clock | clock, clock | clock,True,True
+en_control,key,சாவி,1,key, key | key, key | key,True,True
+en_control,wall,சுவர்,1,wall, wall | wall, wall | wall,True,True
+en_control,roof,கூரை,1,roof, roof | roof, roof | roof,True,True
+en_control,field,வயல்,1,field, field | field, field | field,True,True
+en_control,farmer,விவசாயி,1,farmer, farmer | farmer, farmer | farmer,True,True
+en_control,rope,கயிறு,1,rope, rope | rope, rope | rope,True,True
+en_control,cloth,துணி,1,cloth, cloth | cloth, cloth | cloth,True,True
+en_control,shirt,சட்டை,1,shirt, shirt | shirt, shirt | shirt,True,True
+en_control,umbrella,குடை,1,umbrella, umbrella | umbrella, umbrella | umbrella,True,True
+en_control,smoke,புகை,1,smoke, smoke | smoke, smoke | smoke,True,True
+en_control,light,ஒளி,1,light, light | light, light | light,True,True
+en_control,shadow,நிழல்,1,shadow, shadow | shadow, shadow | shadow,True,True
+en_control,dream,கனவு,1,dream, dream | dream, dream | dream,True,True
+en_control,truth,உண்மை,1,truth, truth | truth, truth | truth,True,True
+en_control,love,அன்பு,1,love, love | love, love | love,True,True
+en_control,fear,பயம்,1,fear, fear | fear, fear | fear,True,True
+en_control,bridge,பாலம்,1,bridge,bridge |  bridge,bridge |  bridge,True,True
+en_control,lake,ஏரி,1,lake, lake | lake, lake | lake,True,True
+en_control,garden,தோட்டம்,1,garden, garden | garden, garden | garden,True,True
+en_control,mango,மாம்பழம்,1,mango, mango | mango, mango | mango,True,True
+en_control,coconut,தேங்காய்,1,coconut, coconut | coconut, coconut | coconut,True,True
+en_control,banana,வாழைப்பழம்,1,banana, banana | banana, banana | banana,True,True
+en_control,onion,வெங்காயம்,1,onion, onion | onion, onion | onion,True,True
+en_control,tea,தேநீர்,1,tea, tea | tea, tea | tea,True,True
+en_control,goat,ஆடு,1,goat, goat | goat, goat | goat,True,True
+en_control,chicken,கோழி,1,chicken, chicken | chicken, chicken | chicken,True,True
+en_control,crow,காகம்,1,crow, crow | crow, crow | crow,True,True
+en_control,peacock,மயில்,2,pe | acock,pe |  peacock, peacock,True,True
+en_control,parrot,கிளி,1,parrot, parrot | parrot, parrot | parrot,True,True
+en_control,ant,எறும்பு,1,ant,ant |  ant,ant |  ant,True,True
+en_control,spider,சிலந்தி,1,spider, spider | spider, spider | spider,True,True
+en_control,butterfly,பட்டாம்பூச்சி,1,butterfly, butterfly | butterfly, butterfly | butterfly,True,True
+en_control,bone,எலும்பு,1,bone, bone | bone, bone | bone,True,True
+en_control,skin,தோல்,1,skin, skin | skin, skin | skin,True,True
+en_control,tongue,நாக்கு,2,tong | ue, tongue | tong, tongue | tong,True,True
+en_control,finger,விரல்,1,finger, finger | finger, finger | finger,True,True
+en_control,neck,கழுத்து,1,neck, neck | neck, neck | neck,True,True
+en_control,stomach,வயிறு,2,st | omach,st |  stomach, stomach,True,True
