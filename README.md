@@ -10,7 +10,7 @@ The repository holds two experiments and the literature-review log:
 | Folder | What it contains | Paper |
 |---|---|---|
 | `experiment_a_tokenization/` | Tamil tokenizer audit: fertility, characters per token, word fragmentation and akshara split rate for 32 tokenizers (24 distinct), plus robustness across text types, a parallel Tamil/English cost ratio, and a twelve-language comparison on FLORES-200 | Section 6, Tables 4–6, Figures 2–3 |
-| `experiment_b_latent_language/` | Logit-lens and tuned-lens study of whether 1–8B models pass through English while producing Tamil (12 models, plus Gemma-4-E2B reported separately) | Section 7, Tables 7–8, Figure 4 |
+| `experiment_b_latent_language/` | Logit-lens, tuned-lens and causal-ablation study of whether 1–8B models pass through English while producing Tamil (12 models, plus Gemma-4-E2B reported separately) | Section 7, Tables 7–9, Figure 4 |
 | `analysis/` | Scripts that compute the statistics and figures reported in the paper from the result files | Sections 6–7 |
 | `literature_review/` | Search records and screening log of the structured review | Section 2, Appendix A |
 
@@ -30,7 +30,9 @@ the English word in their upper-middle layers before producing the Tamil answer.
 rank-correlated with task accuracy (Spearman ρ = 0.88), tends to be stronger for correctly answered
 items, and was added rather than removed by continued Tamil pre-training of Llama-2 (Tamil-LLaMA). A
 tuned-lens check on three models weakens the English signal; in the description task it remains clear
-for Sarvam-1.
+for Sarvam-1. Removing the English-aligned directions in layers 30-90% deep roughly halves accuracy
+on the Tamil-only description task in Sarvam-1, Llama-3.2-3B and Gemma-3-1B, while removing an
+unrelated word's directions does not; copying a Tamil word is unaffected.
 
 ## Setup
 
@@ -68,6 +70,7 @@ cd ../analysis
 python analyze_latent.py && python fig_latent.py && python fig_fertility.py
 python multilingual_analysis.py
 python compare_lenses.py
+python causal_table.py
 python summarize_from_files.py google/gemma-4-E2B
 ```
 

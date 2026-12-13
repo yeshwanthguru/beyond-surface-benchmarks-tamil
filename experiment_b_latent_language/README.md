@@ -50,6 +50,9 @@ python causal_ablation.py --models google/gemma-3-4b-pt --offload
   `token_check_*.csv` (how each word is tokenized), `plot_*.png/pdf`. `summary.csv` covers the 12
   models; Gemma-4-E2B's summary is recomputed from its per-model files by
   `analysis/summarize_from_files.py`, because its run was stopped before `summary.csv` was rewritten.
+- `results_causal/`: the causal test for Sarvam-1, Gemma-3-1B and Llama-3.2-3B. `causal_items.csv` has
+  one row per concept and task with correctness, answer log-probability and the English peak under
+  each condition; `causal_summary.csv` has the per-model results.
 - `results_tuned_lens/`: the same files for Gemma-3-1B, Llama-3.2-1B and Sarvam-1 read with the tuned lens.
 - `tuned_lens/<model>/eval.csv`: held-out KL divergence to the final-layer distribution, per layer, for
   the logit lens and the tuned lens; `train_info.json`: training settings. The trained translators

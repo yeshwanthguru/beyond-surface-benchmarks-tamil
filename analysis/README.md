@@ -10,3 +10,4 @@ Run from this folder after the experiments (or directly on the included results)
 | `compare_lenses.py` | Table 8: held-out KL and relative English scores under the logit and tuned lens |
 | `summarize_from_files.py` | the Gemma-4-E2B summary reported in Section 7 |
 | `multilingual_analysis.py` | Table 6 and Figure 3: merges the two multilingual runs, removes duplicate tokenizers, and estimates the script and morphology factors (`out/multilingual_*.csv`, `out/fig_multilingual.pdf`) |
+| `causal_table.py` | Table 9: accuracy with the English directions removed vs. the controls, with Holm-corrected tests |
